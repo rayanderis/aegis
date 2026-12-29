@@ -1,0 +1,13 @@
+PASS five simulated pings OBSERVE
+PASS quiet OBSERVE
+PASS missing DNS HOLD
+PASS bounded HOLD
+PASS expired HOLD
+PASS future HOLD
+PASS truncated HOLD
+PASS counts HOLD
+PASS revision REVIEW
+PASS unknown REVIEW
+PASS P2 REVIEW
+PASS P1 with missing data REVIEW
+PASS invalid count rejected
